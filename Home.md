@@ -1,4 +1,8 @@
-Welcome to the Portfolio wiki!
+4 projects
+- classification
+- regression
+- clustering
+- deep/nlp learning
 
 Will process at least two of the following datasets: 
 - multibeam echo sounder, 
