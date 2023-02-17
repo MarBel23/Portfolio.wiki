@@ -1,10 +1,12 @@
-https://marbel23.github.io/Portfolio/
+Site under construction https://marbel23.github.io/Portfolio/
 
-4 projects
+Projects
 - classification
 - regression
 - clustering
 - deep/nlp learning
+
++ Machine Learning & Data Mining with Python
 
 Will process at least two of the following datasets: 
 - multibeam echo sounder, 
